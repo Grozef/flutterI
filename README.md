@@ -1,16 +1,21 @@
 # inspection
 
-A new Flutter project.
+Application d'inspection terrain en Flutter : creer une inspection et consulter l'historique.
 
-## Getting Started
+## Ecrans
 
-This project is a starting point for a Flutter application.
+| Ecran | Role |
+|---|---|
+| `home_screen` | Accueil |
+| `new_inspection_screen` | Saisie d'une nouvelle inspection |
+| `inspection_history_screen` | Historique des inspections |
 
-A few resources to get you started if this is your first Flutter project:
+Les donnees passent par `lib/services/inspection_service.dart`, les structures sont dans
+`lib/models/`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Lancer
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run
+```
